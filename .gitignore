@@ -1,0 +1,9 @@
+# Ignorar variáveis de ambiente e senhas
+.env
+
+# Ignorar o volume do banco de dados local
+mysql_data/
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
