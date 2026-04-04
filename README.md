@@ -1,19 +1,24 @@
 # 🚀 DevOps Monitoring SaaS
 
-🌐 Languages:
-- 🇧🇷 [Português](#portugues)
-- 🇺🇸 [English](#english)
-- 🇪🇸 [Español](#espanol)
+<p align="center">
+  🌐 Select Language:
+  <br><br>
+  🇧🇷 <a href="#portugues">Português</a> |
+  🇺🇸 <a href="#english">English</a> |
+  🇪🇸 <a href="#espanol">Español</a>
+</p>
 
 ---
 
-## Portugues
+<a id="portugues"></a>
+
+## 🇧🇷 Português
 
 ### 📌 Sobre o projeto
 
 Este projeto tem como objetivo desenvolver um sistema SaaS de monitoramento de TI para pequenas empresas, com foco em disponibilidade de serviços e prevenção de falhas operacionais.
 
-Foi utilizado **Docker** e **CI/CD** para estruturar o ambiente e automação.
+Foi utilizado **Docker** e **CI/CD** para simular um ambiente real de DevOps.
 
 ---
 
@@ -30,9 +35,9 @@ Foi utilizado **Docker** e **CI/CD** para estruturar o ambiente e automação.
 ### 🚀 Próximas versões
 
 - Melhorias frontend/backend  
-- Responsividade  
+- Responsividade (mobile)  
 - Monitoramento real  
-- Alertas  
+- Sistema de alertas  
 
 ---
 
@@ -49,3 +54,7 @@ Foi utilizado **Docker** e **CI/CD** para estruturar o ambiente e automação.
 
 ```bash
 docker compose up -d
+
+![CI](https://img.shields.io/badge/CI-passing-green)
+![Docker](https://img.shields.io/badge/docker-ready-blue)
+![Status](https://img.shields.io/badge/status-in%20development-yellow)
